@@ -1,5 +1,3 @@
-# Architecture
-
 This page covers the overall technical architecture of the ICAMI 2026 website: the tech stack, project structure, dependency list, and build configuration.
 
 ## Tech stack
