@@ -1,5 +1,3 @@
-# Routes
-
 Every page in the application lives under `src/app/` following Next.js App Router conventions. Each route has a `page.js` file that exports a default React component.
 
 ## Route table
